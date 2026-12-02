@@ -7,7 +7,5 @@ export function verifyUserRole(roleToVerify: 'ADMIN' | 'MEMBER') {
         if (role !== roleToVerify) {
             return reply.status(403).send({ message: 'Forbidden.' })
         }
-
-        return reply.status(200).send()
     }
 }
