@@ -18,7 +18,8 @@ jobs:
 
       - run: npx prisma generate
         env:
-          # Unit tests don't verify the actual DATABASE_URL, it just expects a string formatted like below
+          # Unit tests don't verify the actual DATABASE_URL
+          # However, "env" variable requests DATABASE_URL to be declated and expects a string formatted like below
           DATABASE_URL: "postgresql://user:password@localhost:5432/mydb?schema=public"
 
       - run: npm run test
