@@ -12,8 +12,7 @@
     "test:watch": "vitest --project unit",
     "test:e2e:watch": "vitest --project e2e",
     "test:coverage": "vitest run --coverage",
-    "test:ui": "vitest --ui",
-    "postinstall": "prisma generate"
+    "test:ui": "vitest --ui"
   },
   "keywords": [],
   "author": "",
